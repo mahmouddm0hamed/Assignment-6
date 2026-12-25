@@ -1,5 +1,23 @@
 ﻿
+#region Part 01
 
+// Question 1:
+// a) What is the difference between a class and a struct?
+// - A class is a reference type stored on the heap (copied by reference), supports inheritance, and can be null.
+// - A struct is a value type usually stored on the stack (copied by value), does not support inheritance, and is meant for small, lightweight data objects.
+
+// b) Why are classes more suitable than structs for large applications?
+// - Classes avoid expensive copying of large data because only a reference is passed around.
+// - They support full OOP features like inheritance and polymorphism, making large systems easier to organize, extend, and maintain.
+
+// Question 2:
+// a) Parent class: Shipment
+// b) Child class: ExpressShipment
+// c) Members inherited by ExpressShipment: TrackingCode (and any other public/protected members defined in Shipment)
+// d) Why is inheritance better than duplicating the same code in multiple classes?
+// - It promotes code reuse, reduces duplication, keeps the code easier to maintain (changes are made in one place), and allows polymorphism.
+
+#endregion
 DeliveryCenter center = new DeliveryCenter();
 Console.WriteLine("Enter Delivery Center Name:");
 center.CenterName = Console.ReadLine();
